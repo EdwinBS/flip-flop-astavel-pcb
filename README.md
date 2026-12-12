@@ -20,7 +20,7 @@ A placa de fenolite (5 cm × 5 cm) foi confeccionada via transferência térmica
 | ![Placa Frente](https://raw.githubusercontent.com/EdwinBS/flip-flop-astavel-pcb/main/midia/placa-frente.jpg) | ![Placa Trilhas](https://raw.githubusercontent.com/EdwinBS/flip-flop-astavel-pcb/main/midia/placa-trilhas.jpg) |
 
 ## Etapas de Fabricação e Encapsulamento 3D
-Para tornar o dispositivo portátil e autônomo, foi projetado e impresso um gabinete 3D (fatiado no Bambu Lab) com bateria de lítio interna e módulo carregador USB-C.
+Para tornar o dispositivo portátil e autônomo, foi projetado e impresso um case 3D (fatiado no Bambu Lab) com bateria de lítio interna e módulo carregador USB-C.
 
 | Corrosão no Percloreto | Placa Após Corrosão | Furação (Broca 1,0 mm) |
 | :---: | :---: | :---: |
