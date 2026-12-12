@@ -5,7 +5,7 @@ Projeto de eletrônica desenvolvido durante a graduação em **Engenharia de Com
 ## Funcionamento
 O circuito é um oscilador de relaxação composto por dois transistores **BC546 (NPN)** em configuração de realimentação cruzada. A carga e descarga alternada dos capacitores eletrolíticos de **22 µF** através dos resistores de base (**1 kΩ**) força cada transistor a alternar continuamente entre corte e saturação, gerando uma onda quadrada que aciona os dois LEDs alternadamente.
 
-* 📄 **[Acesse aqui a Documentação Técnica Completa (PDF)](https://github.com/EdwinBS/flip-flop-astavel-pcb/blob/main/docs/relatorio-flip-flop-astavel.pdf)**
+* 📄 **[Acesse aqui a Documentação Técnica Completa (PDF)](https://github.com/EdwinBS/flip-flop-astavel-pcb/blob/main/docs/documentacao-flip-flop-astavel-e-pcb.pdf))**
 * ⚡ **[Abra a simulação interativa no Falstad](https://www.falstad.com/s.py?s=qy5gt2)**
 * 📦 **[Baixar modelo 3D da case (.STL)](https://github.com/EdwinBS/flip-flop-astavel-pcb/blob/main/3d/case-flip-flop-astavel.stl)**
 
